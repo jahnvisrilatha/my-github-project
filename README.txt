@@ -1,1 +1,1 @@
-Hello git! This is my first repository
+Adding a new line to the file 
