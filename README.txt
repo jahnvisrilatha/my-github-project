@@ -1,1 +1,1 @@
-Adding a new line to the file 
+New line added to the file
