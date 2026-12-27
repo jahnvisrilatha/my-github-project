@@ -1,1 +1,1 @@
-Line 1:Shared content
+Line 1: Modified differently by User 2 on branch-Y
