@@ -1,2 +1,1 @@
-Hello git ! this is my first repository.
-A line is changed for the Task2 
+Resolved line combining master and feature-A
